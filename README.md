@@ -170,7 +170,7 @@ CREATE TABLE Posts (
 
 ## 👨‍💻 Author
 
-Your Name
+Deepthi Suddapalli
 
 ---
 
